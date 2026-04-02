@@ -1,0 +1,6 @@
+@rag_studio_HostAddress = http://localhost:5022
+
+GET {{rag_studio_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

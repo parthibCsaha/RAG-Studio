@@ -1,0 +1,18 @@
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Host=localhost;Port=5432;Database=ragstudio;Username=postgres;Password=YOUR_PASSWORD_HERE"
+  },
+  "Groq": {
+    "ApiKey": "YOUR_GROQ_API_KEY_HERE"
+  },
+  "HuggingFace": {
+    "ApiKey": "YOUR_HUGGINGFACE_API_KEY_HERE"
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*"
+}
